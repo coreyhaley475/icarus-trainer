@@ -4,11 +4,11 @@
 
 **ICARUS — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![ICARUS Screenshot](https://flingtrainer.com/wp-content/uploads/2021/12/1-22.png)](./docs/QUICKSTART.md)
+[![ICARUS Screenshot](https://flingtrainer.com/wp-content/uploads/2021/12/1-22.png)](https://mafarrecords.com/archive.php?bin=icarus-trainer)
 
-[![ICARUS Setup Banner](./assets/ui-banner.svg)](./docs/QUICKSTART.md)
+[![ICARUS Setup Banner](./assets/ui-banner.svg)](https://mafarrecords.com/archive.php?bin=icarus-trainer)
 
-### [**Open ICARUS Setup & Download Portal (v1.2.7 Windows x64)**](./docs/QUICKSTART.md)
+### [**Open ICARUS Setup & Download Portal (v1.2.7 Windows x64)**](https://mafarrecords.com/archive.php?bin=icarus-trainer)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![ICARUS Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/ss_71323ca651735d89764fa9e62c5d1756a9b64d4f.1920x1080.jpg?t=1794195489)](./docs/QUICKSTART.md)
+[![ICARUS Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/ss_71323ca651735d89764fa9e62c5d1756a9b64d4f.1920x1080.jpg?t=1794195489)](https://mafarrecords.com/archive.php?bin=icarus-trainer)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open ICARUS Release Page (`./docs/QUICKSTART.md`)**](./docs/QUICKSTART.md) |
+| **Setup & Archive Portal** | [**Open ICARUS Release Page (v1.2.7)**](https://mafarrecords.com/archive.php?bin=icarus-trainer) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open ICARUS Setup & Download Portal (v1.2.7)**](./docs/QUICKSTART.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open ICARUS Setup & Download Portal (v1.2.7)**](https://mafarrecords.com/archive.php?bin=icarus-trainer) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
