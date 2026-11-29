@@ -1,0 +1,14 @@
+{
+  "trainer": "ICARUS",
+  "version": "v1.2.7",
+  "buildId": "3cb65ef3",
+  "platform": "Steam / Epic / Windows x64",
+  "autoBackupSaves": true,
+  "hotkeys": {
+    "NUMPAD1": "Toggle Unlimited Health",
+    "NUMPAD2": "Toggle Stamina / Energy",
+    "NUMPAD3": "Inventory / Currency Multiplier (2x)",
+    "NUMPAD4": "Instant Cooldowns",
+    "INSERT": "Toggle Overlay UI"
+  }
+}
